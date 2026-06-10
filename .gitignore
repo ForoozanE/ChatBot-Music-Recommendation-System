@@ -1,0 +1,39 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# JavaScript / React
+node_modules/
+frontend/build/
+frontend/.cache/
+external_apis/lyrics-api/node_modules/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+api.txt
+.cache
+
+# Datasets, generated indexes, and runtime logs
+data/
+mpd.v1/
+dialogue_export/
+musiccrs/dialogue_export/
+text.txt
+llm_services/*.npy
+llm_services/*.faiss
+news_search/whoosh_index/
+news_search/billboard_pages.json
+news_search/billboard_news.json
+
+# Local notes
+todo.txt
